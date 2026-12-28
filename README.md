@@ -24,35 +24,7 @@ I study **how we measure biological age, and when those measurements break.**
 
 Most clinical aging clocks were fit at sea level on European-ancestry cohorts. My work asks whether they stay calibrated for people who don't look like the training data, starting with Bogotá at 2,600 m, where altitude shifts the very biomarkers the clocks rely on.
 
-<table>
-<tr>
-<td valign="top" width="56%">
-
-**My story**
-
-I started at the bench: cell culture, PCR and antibiotic-resistant bacteria in a human genetics lab. Then oncology trials at MSD taught me how fragile clinical data can be. I learned to code because my questions outgrew Excel, and now I write the pipelines, the statistics and, at hackathons, the apps around them.
-
-I also care about who gets to do science. I led IEEE Women in Engineering at Uniandes and co-founded a youth AI community in Bogotá.
-
-</td>
-<td valign="top" width="44%">
-
-**Current focus**
-
-- Aging clocks in underrepresented populations
-- Uncertainty for individual biomarker estimates
-- Single-cell and 3D tools for exploring biology
-- AI for health in Latin America
-
-**Open to**
-
-- Research and data-science roles
-- PhD positions starting 2027
-- Collaborations and hackathon teams
-
-</td>
-</tr>
-</table>
+I'm a biologist and microbiologist who learned to code to answer her own questions. Now I write the pipelines, the statistics and, at hackathons, the apps around them.
 
 ### 🧬 About me
 
@@ -158,8 +130,8 @@ laura <- list(
 **Bioinformatics**
 
 <p align="center">
-<img src="https://img.shields.io/badge/Seurat-scRNA--seq-3b5bdb-Seurat?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/CellChat-cell%20communication-3b5bdb-CellChat?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/STARsolo-10x-3b5bdb-STARsolo?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/Terra.bio-cloud%20workflows-3b5bdb-Terra.bio?style=flat-square" alt="" /> <br>
-<img src="https://img.shields.io/badge/QIIME2-microbiome-0f8a74-QIIME2?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/DADA2-amplicons-0f8a74-DADA2?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/MAFFT%20%2B%20FastTree-phylogenies-0f8a74-MAFFT?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/3Dmol.js-PDB%20structures-c2255c-3Dmol.js?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/tidyverse-R-c2255c-tidyverse?style=flat-square" alt="" /> </p>
+<img src="https://img.shields.io/badge/Seurat-scRNA--seq-3b5bdb?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/CellChat-cell%20communication-3b5bdb?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/STARsolo-10x-3b5bdb?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/Terra.bio-cloud%20workflows-3b5bdb?style=flat-square" alt="" /> <br>
+<img src="https://img.shields.io/badge/QIIME2-microbiome-0f8a74?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/DADA2-amplicons-0f8a74?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/MAFFT%20%2B%20FastTree-phylogenies-0f8a74?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/3Dmol.js-PDB%20structures-c2255c?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/tidyverse-R-c2255c?style=flat-square" alt="" /> </p>
 
 **Compute and workflow**
 
@@ -169,7 +141,7 @@ laura <- list(
     <td align="center" width="86"><img src="https://cdn.simpleicons.org/github/888888" width="40" height="40" alt="GitHub" /><br><sub><b>GitHub</b></sub></td>
 </tr></table>
 <p align="center">
-<img src="https://img.shields.io/badge/Slurm-HPC-59636e-Slurm?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/OpenMP%20%2B%20MPI-parallel-59636e-OpenMP?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/Dask-distributed-59636e-Dask?style=flat-square" alt="" /> </p>
+<img src="https://img.shields.io/badge/Slurm-HPC-59636e?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/OpenMP%20%2B%20MPI-parallel-59636e?style=flat-square" alt="" /> <img src="https://img.shields.io/badge/Dask-distributed-59636e?style=flat-square" alt="" /> </p>
 
 **Prototyping and 3D, the hackathon side**
 
@@ -201,13 +173,6 @@ laura <- list(
 - 📜 NVIDIA Deep Learning Institute, Applications of AI for Anomaly Detection · Stanford, AI in Healthcare
 
 ### 🌱 Beyond the lab
-
-<p>
-  <img src="https://img.shields.io/badge/Young%20AI%20Leaders-Bogotá%20hub-3b5bdb?style=flat-square" alt="Young AI Leaders Bogotá" />
-  <img src="https://img.shields.io/badge/IEEE%20WIE-Uniandes-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Women in Engineering Uniandes" />
-  <img src="https://img.shields.io/badge/OASIS-XR%20group-c2255c?style=flat-square" alt="OASIS immersive technologies group" />
-  <img src="https://img.shields.io/badge/Universidad%20de%20los%20Andes-MSc-f2b84b?style=flat-square" alt="Universidad de los Andes" />
-</p>
 
 Co-founder of Young AI Leaders Bogotá (ITU AI for Good network) · Former co-founder and CGO of [COCO Health](https://cocohealth.app) · President, IEEE Women in Engineering Uniandes (2025–26)
 
